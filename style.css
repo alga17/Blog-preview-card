@@ -1,0 +1,91 @@
+:root {
+    --Yellow: hsl(47, 88%, 63%);
+    --White: hsl(0, 0%, 100%);
+    --Gray_500: hsl(0, 0%, 42%);
+    --Gray_950: hsl(0, 0%, 7%);
+}
+
+
+body {
+    display: flex;
+    max-width: 1440px;
+    max-height: 960px;
+    background-color: var(--Yellow);
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    min-height: 100vh;
+    font-family: "Figtree", sans-serif;
+}
+
+.white_box {
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+    width: 260px;
+    height: 370px;
+    background-color: var(--White);
+    border-radius: 15px;
+    border: 1px solid black;
+    border-right: 7px solid black;
+    border-bottom: 7px solid black;
+}
+
+.img {
+    width: 260px;
+    border-radius: 10px;
+}
+
+.yellow_box {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    margin-top: 20px;
+    width: 70px;
+    height: 25px;
+    border-radius: 5px;
+    background-color: var(--Yellow);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.date_published {
+    margin-top: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: black;
+}
+
+.name {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: 800;
+    color: black;
+    text-decoration: none;
+    transition: all 0.3s ease;   
+}
+
+.name:hover {
+    color: var(--Yellow);
+}
+
+p {
+    font-size: 14px;
+    color: var(--Gray_500);
+}
+
+.avatar {
+    display: inline-flex;
+    align-items: center;
+}
+
+.avatar_img {
+    height: 35px;
+}
+
+.avatar_name {
+    padding-left: 7px;
+    font-size: 13px;
+    font-weight: 800;
+}
