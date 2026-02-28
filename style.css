@@ -5,11 +5,13 @@
     --Gray_950: hsl(0, 0%, 7%);
 }
 
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
 
 body {
     display: flex;
-    max-width: 1440px;
-    max-height: 960px;
     background-color: var(--Yellow);
     justify-content: center;
     align-items: center;
@@ -20,48 +22,51 @@ body {
 
 .white_box {
     display: flex;
-    padding: 20px;
+    align-items: center;
     flex-direction: column;
-    width: 260px;
-    height: 370px;
+    width: 380px;
+    height: 520px;
     background-color: var(--White);
-    border-radius: 15px;
+    border-radius: 25px;
     border: 1px solid black;
-    border-right: 7px solid black;
-    border-bottom: 7px solid black;
+    border-right: 10px solid black;
+    border-bottom: 10px solid black;
 }
 
 .img {
-    width: 260px;
+    width: 330px;
     border-radius: 10px;
+    margin-top: 20px;
 }
 
 .yellow_box {
     display: inline-flex;
     justify-content: center;
     align-items: center;
-    padding: 5px;
-    margin-top: 20px;
-    width: 70px;
-    height: 25px;
+    width: 80px;
+    height: 30px;
     border-radius: 5px;
     background-color: var(--Yellow);
-    font-size: 13px;
-    font-weight: 700;
+    margin-right: auto;
+    margin-top: 15px;
+    margin-left: 20px;
+    font-size: 15px;
+    font-weight: 900;
 }
 
 .date_published {
-    margin-top: 10px;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     color: black;
+    margin: 15px auto 15px 20px;
 }
 
 .name {
-    margin-top: 15px;
-    font-size: 20px;
-    font-weight: 800;
+    font-weight: bold;
     color: black;
+    margin-right: auto;
+    margin-left: 20px;
+    font-size: 25px;
     text-decoration: none;
     transition: all 0.3s ease;   
 }
@@ -71,13 +76,15 @@ body {
 }
 
 p {
-    font-size: 14px;
+    font-size: 17px;
     color: var(--Gray_500);
+    margin: 15px 0 0 20px;
 }
 
 .avatar {
     display: inline-flex;
     align-items: center;
+    margin: 25px auto 0 20px;
 }
 
 .avatar_img {
@@ -86,6 +93,6 @@ p {
 
 .avatar_name {
     padding-left: 7px;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 800;
 }
